@@ -35,11 +35,32 @@ h1, h2, h3, h4, p, label { color: #304636 !important; }
     -webkit-text-fill-color: #304636 !important;
 }
 
-.stTextArea textarea {
-    background: #FFFFFF !important;
+.stTextArea textarea,
+[data-testid="stTextArea"] textarea {
+    background-color: #FFFFFF !important;
     color: #304636 !important;
-    border: 1px solid #C7D3C2 !important;
+    -webkit-text-fill-color: #304636 !important;
+    caret-color: #304636 !important;
+    border: 1.5px solid #C7D3C2 !important;
     border-radius: 12px !important;
+    font-size: 15px !important;
+    font-family: monospace !important;
+    color-scheme: light !important;
+    opacity: 1 !important;
+}
+
+.stTextArea textarea::placeholder,
+[data-testid="stTextArea"] textarea::placeholder {
+    color: #8A9688 !important;
+    -webkit-text-fill-color: #8A9688 !important;
+    opacity: 1 !important;
+}
+
+.stTextArea textarea:focus,
+[data-testid="stTextArea"] textarea:focus {
+    border-color: #526B57 !important;
+    box-shadow: 0 0 0 2px rgba(82, 107, 87, 0.15) !important;
+    outline: none !important;
 }
 
 [data-testid="stFileUploader"] {
